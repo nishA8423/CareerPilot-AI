@@ -1,0 +1,69 @@
+.skill-page {
+  padding: 50px 30px;
+  text-align: center;
+}
+
+.skill-page h1 {
+  color: #172554;
+  font-size: 34px;
+}
+
+.skill-page > p {
+  color: #64748b;
+  margin: 15px 0 30px;
+}
+
+.skill-box {
+  max-width: 500px;
+  margin: auto;
+  padding: 30px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.skill-box label {
+  text-align: left;
+  color: #172554;
+  font-weight: bold;
+}
+
+.skill-box input,
+.skill-box select {
+  padding: 13px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  font-size: 15px;
+}
+
+.skill-box button {
+  background: #6366f1;
+  color: white;
+  padding: 13px;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.skill-results {
+  max-width: 500px;
+  margin: 30px auto;
+  padding: 25px;
+  background: white;
+  border-radius: 12px;
+  text-align: left;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.skill-results h2 {
+  color: #4f46e5;
+  margin-bottom: 15px;
+}
+
+.skill-results p {
+  padding: 8px 0;
+  color: #475569;
+}
